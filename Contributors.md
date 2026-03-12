@@ -1,5 +1,6 @@
 # Contributors
 - [itzharshini](https://github.com/itzharshini)
+- [Toluwanimi](https://github.com/DevTolu79)
 - [lonely_white](https://github.com/lonelywhite233)
  - [primemorti8-netizen](https://github.com/primemorti8-netizen)
 - [Ankush Gulia](https://github.com/ankushkgulia)
@@ -8,6 +9,7 @@
 - [Maurice Carroll] (https://github.com/nwbikedude)
 - [Ton Lin]
 - [Saqib Anjum Masoodi](https://github.com/SaqibMasoodi)
+- [Chidera Okere] (https://github.com/okerescm)
 - [Naim Muaz](https://github.com/naimmuaz)
 - [Justin Thomas](https://github.com/justinthomas11)
 - [Ibrahim_Abbas] (https://github.com/IbrahimAbbas-spec)
@@ -1542,4 +1544,3 @@ Merjen Amanmuradova
 - [sangjinnnggg](https://github.com/sangjinnnggg)
 - [Kejimi-data] (https://github.com/Kejimi-data)
 - [Ishola-Tosin-G](https://github.com/Ishola-Tosin-G)
-
